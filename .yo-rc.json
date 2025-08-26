@@ -1,0 +1,18 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "22.14.0",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "sample-crud",
+    "libraryId": "00f7bacf-18b4-4e30-b071-ce06d6467433",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "sample-crud",
+    "solutionShortDescription": "sample-crud description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}
